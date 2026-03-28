@@ -9,7 +9,7 @@ interface AdminUser {
   id: string
   email: string
   name: string
-  role: "ADMIN" | "CARGO_ADMIN"
+  role: "ADMIN" | "CARGO_ADMIN" | "DATAADMIN"
 }
 
 export function TopHeader({ admin }: { admin?: AdminUser | null }) {
